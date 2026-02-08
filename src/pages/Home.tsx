@@ -1,4 +1,3 @@
-import React from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowRight } from 'lucide-react'
 
@@ -91,7 +90,7 @@ export function Home() {
                 <div className="mb-6">
                   <h4 className="text-sm font-semibold text-gray-300 mb-2">Color Scheme</h4>
                   <div className="flex gap-2">
-                    {design.colors.map((color, idx) => (
+                    {design.colors.map((color) => (
                       <div
                         key={color}
                         className="flex-1 h-8 rounded-lg border border-gray-600"

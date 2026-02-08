@@ -1,5 +1,4 @@
-import React from 'react'
-import { Routes, Route, Link } from 'react-router-dom'
+import { Routes, Route } from 'react-router-dom'
 import { Home } from './pages/Home'
 import { Design1 } from './pages/Design1'
 import { Design2 } from './pages/Design2'
