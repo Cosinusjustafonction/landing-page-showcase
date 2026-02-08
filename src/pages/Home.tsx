@@ -26,6 +26,14 @@ export function Home() {
       preview: '/design-3',
       colors: ['Navy', 'Teal'],
       features: ['CTA Block', 'How It Works', 'Social Proof']
+    },
+    {
+      id: 4,
+      name: 'Design 4',
+      description: 'Modern white theme with sky blue accents, navbar and clean illustrations',
+      preview: '/design-4',
+      colors: ['White', 'Sky Blue'],
+      features: ['Navbar', 'Illustrations', 'CTA Section']
     }
   ]
 
@@ -44,15 +52,15 @@ export function Home() {
         {/* Intro Section */}
         <div className="mb-16 text-center">
           <h2 className="text-4xl sm:text-5xl font-bold mb-4 bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent">
-            Three Stunning Landing Page Designs
+            Four Stunning Landing Page Designs
           </h2>
           <p className="text-xl text-gray-400 max-w-2xl mx-auto">
-            Explore our three unique landing page examples. Each design showcases different styles, layouts, and components. Select the one that best matches your vision.
+            Explore our four unique landing page examples. Each design showcases different styles, layouts, and components. Select the one that best matches your vision.
           </p>
         </div>
 
         {/* Design Grid */}
-        <div className="grid md:grid-cols-3 gap-8 mb-12">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
           {designs.map((design) => (
             <div
               key={design.id}
